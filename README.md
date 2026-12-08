@@ -7,7 +7,7 @@ An minimalist DE based on i3wm and szcheme.
 
 # Installation
 
-## Devuan and Debian based distros
+### Devuan and Debian based distros
 
 ```sh
 sudo apt update
@@ -30,7 +30,7 @@ picom \
 rofimoji
 ```
 
-## Artix and Arch based distros
+### Artix and Arch based distros
 
 ```sh
 sudo pacman -Syu \
@@ -50,3 +50,6 @@ xorg-xrandr \
 xclip \
 picom
 ```
+
+## Recommended programs:
+I recommend `kitty` for the terminal and `Thunar` for browsing files.
