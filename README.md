@@ -7,6 +7,8 @@ An minimalist DE based on i3wm and szcheme.
 
 # Installation
 
+If you use `doas` modify `install.sh`, and rofi `power` script.
+
 ### Devuan and Debian based distros
 
 ```sh
@@ -51,9 +53,13 @@ xclip \
 picom
 ```
 
-## Recommended programs:
+### Recommended programs:
 ```plaintext
 Thunar - file manager
 Kitty - terminal
 pavucontrol - audio control
 ```
+
+-----
+
+Read `install.sh` and then run it.
