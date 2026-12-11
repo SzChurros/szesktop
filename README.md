@@ -58,6 +58,7 @@ picom
 Thunar - file manager
 Kitty - terminal
 pavucontrol - audio control
+xed - text editor
 ```
 
 -----
