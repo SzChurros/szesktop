@@ -36,9 +36,19 @@ else
     cp config/polybar/pc.ini ~/.config/polybar/config.ini
 fi
 
+echo "Copying executable..."
+sudo cp szesktop /usr/local/bin szesktop
+
 echo "Do you want a SDDM .desktop file? y/n"
 read optioninput
 
 if [ $optioninput = "y" ]; then
     sudo cp szesktop.desktop /usr/share/xsessions/szesktop.desktop
+fi
+
+echo "Do you want a tty start file (~/ttyszesk)? y/n"
+read optioninput
+
+if [ $optioninput = "y" ]; then
+    cp ttyszesk ~/ttyszesk
 fi

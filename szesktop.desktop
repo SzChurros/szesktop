@@ -1,9 +1,9 @@
 [Desktop Entry]
 Name=Szesktop
 Comment=Minimalist Tiling Desktop Enviorment
-Exec=i3
-TryExec=i3
+Exec=szesktop
+TryExec=szesktop
 Type=XSession
-X-LightDM-DesktopName=i3
+X-LightDM-DesktopName=szesktop
 Type=Application
 DesktopNames=Szesktop
