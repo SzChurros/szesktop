@@ -3,7 +3,7 @@
 
 # Szesktop
 
-An minimalist DE based on i3wm and szcheme.
+An minimalist DE based on i3wm and [szcheme](https://github.com/SzChurros/szcheme).
 
 # Installation
 
