@@ -52,4 +52,8 @@ picom
 ```
 
 ## Recommended programs:
-I recommend `kitty` for the terminal and `Thunar` for browsing files.
+```plaintext
+Thunar - file manager
+Kitty - terminal
+pavucontrol - audio control
+```
