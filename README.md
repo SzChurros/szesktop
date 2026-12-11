@@ -63,3 +63,8 @@ pavucontrol - audio control
 -----
 
 Read `install.sh` and then run it.
+
+
+# Screenshots
+
+![screenshot0](screenshots/ksnip_20261211-110034.png)
