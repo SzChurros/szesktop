@@ -37,7 +37,7 @@ else
 fi
 
 echo "Copying executable..."
-sudo cp szesktop /usr/local/bin szesktop
+sudo cp szesktop /usr/local/bin/szesktop
 
 echo "Do you want a SDDM .desktop file? y/n"
 read optioninput
