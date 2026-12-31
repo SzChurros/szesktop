@@ -4,7 +4,7 @@ export XDG_CURRENT_DESKTOP="Szesktop"
 export XDG_SESSION_DESKTOP="Szesktop"
 export DESKTOP_SESSION="Szesktop"
 
-export SZESKTOP_VERSION="1.0.1"
+export SZESKTOP_VERSION="1.0.2"
 
 if [ -n "$DBUS_SESSION_BUS_ADDRESS" ]; then
     exec i3
