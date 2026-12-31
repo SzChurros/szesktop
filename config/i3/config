@@ -40,6 +40,8 @@ exec --no-startup-id xset s off       # Disables turning screen off
 exec --no-startup-id xset -dpms       # Disables energy management (DPMS)
 exec --no-startup-id xset s noblank   # Disables black screen
 
+exec --no-startup-id sxhkd # MMB clipboard thing fix
+
 #
 #
 # Dragging windows thing
