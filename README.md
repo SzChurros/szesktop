@@ -29,7 +29,8 @@ xinit \
 x11-xserver-utils \
 xclip \
 picom \
-rofimoji
+rofimoji \
+sxhkd
 ```
 
 ### Artix and Arch based distros
@@ -50,7 +51,8 @@ xorg-server \
 xorg-xinit \
 xorg-xrandr \
 xclip \
-picom
+picom \
+sxhkd
 ```
 
 ### Recommended programs:
